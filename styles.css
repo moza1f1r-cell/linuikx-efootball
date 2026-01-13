@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #000000, #1a1a1a, #003333);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background: #0b0b0b;
+    padding: 30px;
+    width: 360px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,255,204,0.3);
+    text-align: center;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.login-container h1 {
+    color: #00ffcc;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.login-container p {
+    color: #bbb;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.login-container input::placeholder {
+    color: #888;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: #00ffcc;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-container button:hover {
+    background: #00ccaa;
+}
+
+.game-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.game-icons img {
+    width: 32px;
+    opacity: 0.8;
+}
+
+.links {
+    margin-top: 15px;
+}
+
+.links a {
+    display: block;
+    color: #00ffcc;
+    text-decoration: none;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}

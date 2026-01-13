@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>eFootball 2025 | ربح بطاقة</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#000,#0f2027,#003333);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+}
+
+/* ===== Container ===== */
+.container{
+    background:#0b0b0b;
+    width:370px;
+    padding:30px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,255,204,0.35);
+}
+
+/* ===== Logos ===== */
+.logo-main{
+    width:120px;
+    margin-bottom:10px;
+}
+
+.logo-row{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.logo-row img{
+    width:40px;
+    opacity:0.85;
+}
+
+/* ===== Text ===== */
+h1{
+    color:#00ffcc;
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+p{
+    color:#bbb;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+/* ===== Inputs ===== */
+input{
+    width:100%;
+    padding:12px;
+    margin:7px 0;
+    border:none;
+    border-radius:8px;
+    background:#1a1a1a;
+    color:#fff;
+    outline:none;
+}
+
+input::placeholder{
+    color:#888;
+}
+
+/* ===== Button ===== */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    background:#00ffcc;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00ccaa;
+}
+
+/* ===== Loading Page ===== */
+#loadingPage{
+    display:none;
+}
+
+.game-image{
+    width:100%;
+    border-radius:12px;
+    margin:15px 0;
+}
+
+/* ===== Loader ===== */
+.loader{
+    width:55px;
+    height:55px;
+    border:5px solid #1a1a1a;
+    border-top:5px solid #00ffcc;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin:auto;
+}
+
+@keyframes spin{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== Login Page ===== -->
+<div class="container" id="loginPage">
+
+    <!-- Logos -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/EFootball_logo.svg"
+         class="logo-main">
+
+    <div class="logo-row">
+        <img src="https://cdn-icons-png.flaticon.com/512/861/861512.png">
+        <img src="https://cdn-icons-png.flaticon.com/512/53/53283.png">
+        <img src="https://cdn-icons-png.flaticon.com/512/861/861060.png">
+    </div>
+
+    <h1>اربح بطاقة PES 2025</h1>
+    <p>سجّل دخولك وابدأ جمع النقاط</p>
+
+    <input type="text" placeholder="اسم المستخدم" required>
+    <input type="email" placeholder="البريد الإلكتروني" required>
+    <input type="password" placeholder="كلمة المرور" required>
+
+    <button onclick="goLoading()">🎮 تسجيل الدخول</button>
+</div>
+
+<!-- ===== Loading Page ===== -->
+<div class="container" id="loadingPage">
+
+    <!-- Logos -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/EFootball_logo.svg"
+         class="logo-main">
+
+    <img src="https://i.imgur.com/1YcFZ7N.jpg"
+         class="game-image"
+         alt="PES 2025">
+
+    <h1>🎮 جاري التحميل…</h1>
+    <p>يتم تجهيز بطاقة eFootball 2025</p>
+
+    <div class="loader"></div>
+</div>
+
+<script>
+function goLoading(){
+    document.getElementById("loginPage").style.display="none";
+    document.getElementById("loadingPage").style.display="block";
+}
+</script>
+
+</body>
+</html>
